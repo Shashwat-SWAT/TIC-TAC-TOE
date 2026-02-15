@@ -150,7 +150,7 @@ A total of 8 possible winning combinations are evaluated after each move.
 
 
 
-### How to Compile and Run
+### **How to Compile and Run**
 
 
 
@@ -199,4 +199,74 @@ Player (1) enter the place value: 5
 &nbsp;   |  -  X  -
 
 &nbsp;   |  -  -  -
+
+
+
+### **Project Background**
+
+
+
+The original version of this project was developed in C.
+
+
+
+After learning Python during my freshman year, I revisited the original C implementation and rebuilt the entire game in Python. The goal was to translate the same game logic, state management, and win-condition system into a higher-level language while preserving the core structure.
+
+
+
+This progression demonstrates:
+
+
+
+The ability to revisit and improve earlier work
+
+
+
+Transfer of logic across programming languages
+
+
+
+Growth in programming maturity and code organization
+
+
+
+Reinforcement of fundamental concepts through reimplementation
+
+
+
+Rebuilding the same system in Python after initially developing it in C strengthened understanding of:
+
+
+
+Data structure abstraction
+
+
+
+Language-level differences in memory and structure handling
+
+
+
+Writing more modular and readable code
+
+
+
+If you want something slightly more concise:
+
+
+
+### **Development Timeline**
+
+
+
+Initial implementation in C
+
+
+
+Rebuilt and refined in Python during freshman year after learning the language
+
+
+
+Translated core logic (board representation, turn sequencing, win detection) across languages
+
+
 
